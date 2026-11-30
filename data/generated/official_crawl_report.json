@@ -239,26 +239,22 @@
   {
     "slug": "neurips",
     "url": "https://neurips.cc/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "icml",
     "url": "https://icml.cc/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "iclr",
     "url": "https://iclr.cc/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "cvpr",
     "url": "https://cvpr.thecvf.com/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "acl",
@@ -269,8 +265,7 @@
   {
     "slug": "iccv",
     "url": "https://iccv.thecvf.com/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "colt",
@@ -280,8 +275,7 @@
   {
     "slug": "eccv",
     "url": "https://eccv.ecva.net/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "emnlp",
