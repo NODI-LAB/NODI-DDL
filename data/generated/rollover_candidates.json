@@ -8,7 +8,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://crypto.iacr.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:05Z"
+    "checked_at": "2026-12-01T08:33:05Z"
   },
   {
     "slug": "pkc",
@@ -19,7 +19,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://pkc.iacr.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:06Z"
+    "checked_at": "2026-12-01T08:33:07Z"
   },
   {
     "slug": "dsn",
@@ -30,7 +30,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://dsn.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:08Z"
+    "checked_at": "2026-12-01T08:33:08Z"
   },
   {
     "slug": "soups",
@@ -41,7 +41,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.usenix.org/conferences/byname/925",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:08Z"
+    "checked_at": "2026-12-01T08:33:08Z"
   },
   {
     "slug": "dimva",
@@ -52,7 +52,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://dimva.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:09Z"
+    "checked_at": "2026-12-01T08:33:09Z"
   },
   {
     "slug": "isca",
@@ -63,7 +63,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://iscaconf.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:09Z"
+    "checked_at": "2026-12-01T08:33:10Z"
   },
   {
     "slug": "hpca",
@@ -74,7 +74,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://hpca-conf.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:10Z"
+    "checked_at": "2026-12-01T08:33:10Z"
   },
   {
     "slug": "conext",
@@ -85,7 +85,40 @@
     "source": "official_rollover_detector",
     "source_url": "https://conferences.sigcomm.org/co-next/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:19:12Z"
+    "checked_at": "2026-12-01T08:33:13Z"
+  },
+  {
+    "slug": "icml",
+    "type": "year_rollover_candidate",
+    "field": "year",
+    "current": 2026,
+    "candidate": 2027,
+    "source": "official_rollover_detector",
+    "source_url": "https://icml.cc/",
+    "confidence": 0.3,
+    "checked_at": "2026-12-01T08:33:17Z"
+  },
+  {
+    "slug": "iclr",
+    "type": "year_rollover_candidate",
+    "field": "year",
+    "current": 2026,
+    "candidate": 2027,
+    "source": "official_rollover_detector",
+    "source_url": "https://iclr.cc/",
+    "confidence": 0.3,
+    "checked_at": "2026-12-01T08:33:17Z"
+  },
+  {
+    "slug": "cvpr",
+    "type": "year_rollover_candidate",
+    "field": "year",
+    "current": 2026,
+    "candidate": 2027,
+    "source": "official_rollover_detector",
+    "source_url": "https://cvpr.thecvf.com/",
+    "confidence": 0.3,
+    "checked_at": "2026-12-01T08:33:18Z"
   },
   {
     "slug": "acl",
@@ -96,7 +129,18 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.aclweb.org/portal/acl",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:03Z"
+    "checked_at": "2026-12-01T08:33:18Z"
+  },
+  {
+    "slug": "iccv",
+    "type": "year_rollover_candidate",
+    "field": "year",
+    "current": 2025,
+    "candidate": 2027,
+    "source": "official_rollover_detector",
+    "source_url": "https://iccv.thecvf.com/",
+    "confidence": 0.3,
+    "checked_at": "2026-12-01T08:33:18Z"
   },
   {
     "slug": "emnlp",
@@ -107,7 +151,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.aclweb.org/portal/emnlp",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:25Z"
+    "checked_at": "2026-12-01T08:33:19Z"
   },
   {
     "slug": "icra",
@@ -118,7 +162,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:25Z"
+    "checked_at": "2026-12-01T08:33:19Z"
   },
   {
     "slug": "aistats",
@@ -129,7 +173,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://aistats.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:26Z"
+    "checked_at": "2026-12-01T08:33:20Z"
   },
   {
     "slug": "naacl",
@@ -140,7 +184,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.aclweb.org/portal/naacl",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:26Z"
+    "checked_at": "2026-12-01T08:33:20Z"
   },
   {
     "slug": "coling",
@@ -151,7 +195,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://coling.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:28Z"
+    "checked_at": "2026-12-01T08:33:22Z"
   },
   {
     "slug": "ijcai",
@@ -162,7 +206,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://ijcai.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:28Z"
+    "checked_at": "2026-12-01T08:33:22Z"
   },
   {
     "slug": "icaps",
@@ -173,7 +217,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.icaps-conference.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:30Z"
+    "checked_at": "2026-12-01T08:33:24Z"
   },
   {
     "slug": "oopsla",
@@ -184,7 +228,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.sigplan.org/Conferences/OOPSLA/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:30Z"
+    "checked_at": "2026-12-01T08:33:24Z"
   },
   {
     "slug": "ase",
@@ -195,7 +239,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://conf.researchr.org/series/ase",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:31Z"
+    "checked_at": "2026-12-01T08:33:25Z"
   },
   {
     "slug": "issta",
@@ -206,7 +250,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://conf.researchr.org/series/issta",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:31Z"
+    "checked_at": "2026-12-01T08:33:26Z"
   },
   {
     "slug": "vmcai",
@@ -217,7 +261,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.etaps.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:31Z"
+    "checked_at": "2026-12-01T08:33:27Z"
   },
   {
     "slug": "sas",
@@ -228,7 +272,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://staticanalysis.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:32Z"
+    "checked_at": "2026-12-01T08:33:27Z"
   },
   {
     "slug": "icfp",
@@ -239,7 +283,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://icfpconference.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:32Z"
+    "checked_at": "2026-12-01T08:33:27Z"
   },
   {
     "slug": "middleware",
@@ -250,7 +294,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://middleware-conf.github.io/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:44Z"
+    "checked_at": "2026-12-01T08:33:40Z"
   },
   {
     "slug": "msr",
@@ -261,7 +305,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://conf.researchr.org/series/msr",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:45Z"
+    "checked_at": "2026-12-01T08:33:40Z"
   },
   {
     "slug": "icsme",
@@ -272,7 +316,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://conf.researchr.org/series/icsme",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:45Z"
+    "checked_at": "2026-12-01T08:33:41Z"
   },
   {
     "slug": "re",
@@ -283,7 +327,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://conf.researchr.org/series/RE",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:45Z"
+    "checked_at": "2026-12-01T08:33:41Z"
   },
   {
     "slug": "icpc",
@@ -294,7 +338,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://conf.researchr.org/series/icpc",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:46Z"
+    "checked_at": "2026-12-01T08:33:42Z"
   },
   {
     "slug": "icst",
@@ -305,7 +349,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://conf.researchr.org/series/icst",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:20:46Z"
+    "checked_at": "2026-12-01T08:33:42Z"
   },
   {
     "slug": "pods",
@@ -316,7 +360,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://sigmod.org/pods-home/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:00Z"
+    "checked_at": "2026-12-01T08:33:43Z"
   },
   {
     "slug": "recsys",
@@ -327,7 +371,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://recsys.acm.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:00Z"
+    "checked_at": "2026-12-01T08:33:44Z"
   },
   {
     "slug": "stoc",
@@ -338,7 +382,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://acm-stoc.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:04Z"
+    "checked_at": "2026-12-01T08:33:47Z"
   },
   {
     "slug": "cav",
@@ -349,7 +393,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://i-cav.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:05Z"
+    "checked_at": "2026-12-01T08:33:47Z"
   },
   {
     "slug": "lics",
@@ -360,7 +404,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://lics.siglog.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:05Z"
+    "checked_at": "2026-12-01T08:33:47Z"
   },
   {
     "slug": "ccc",
@@ -371,7 +415,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://computationalcomplexity.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:05Z"
+    "checked_at": "2026-12-01T08:33:48Z"
   },
   {
     "slug": "itcs",
@@ -382,7 +426,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://itcs-conf.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:06Z"
+    "checked_at": "2026-12-01T08:33:48Z"
   },
   {
     "slug": "hscc",
@@ -393,7 +437,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://hscc.acm.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:09Z"
+    "checked_at": "2026-12-01T08:33:52Z"
   },
   {
     "slug": "acm-mm",
@@ -404,7 +448,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://acmmm.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:10Z"
+    "checked_at": "2026-12-01T08:33:53Z"
   },
   {
     "slug": "uist",
@@ -415,7 +459,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://uist.acm.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:10Z"
+    "checked_at": "2026-12-01T08:33:53Z"
   },
   {
     "slug": "cscw",
@@ -426,7 +470,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://cscw.acm.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:11Z"
+    "checked_at": "2026-12-01T08:33:54Z"
   },
   {
     "slug": "eurovis",
@@ -437,7 +481,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://www.eurovis.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:12Z"
+    "checked_at": "2026-12-01T08:33:55Z"
   },
   {
     "slug": "recomb",
@@ -448,7 +492,7 @@
     "source": "official_rollover_detector",
     "source_url": "https://recomb.org/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:15Z"
+    "checked_at": "2026-12-01T08:33:57Z"
   },
   {
     "slug": "ismar",
@@ -459,6 +503,6 @@
     "source": "official_rollover_detector",
     "source_url": "https://ismar.net/",
     "confidence": 0.3,
-    "checked_at": "2026-11-30T00:21:15Z"
+    "checked_at": "2026-12-01T08:33:57Z"
   }
 ]
