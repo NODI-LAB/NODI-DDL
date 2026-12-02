@@ -321,7 +321,8 @@
   {
     "slug": "coling",
     "url": "https://coling.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "corl",
