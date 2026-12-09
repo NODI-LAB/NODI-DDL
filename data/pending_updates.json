@@ -598,5 +598,29 @@
     "confidence": 0.3,
     "checked_at": "2026-11-28T01:28:57Z",
     "created_at": "2026-11-28T01:28:57Z"
+  },
+  {
+    "slug": "vis",
+    "type": "year_rollover_candidate",
+    "field": "year",
+    "current": 2026,
+    "candidate": 2027,
+    "source": "official_rollover_detector",
+    "source_url": "https://ieeevis.org/",
+    "confidence": 0.3,
+    "checked_at": "2026-12-09T03:47:45Z",
+    "created_at": "2026-12-09T03:47:45Z"
+  },
+  {
+    "slug": "ubicomp",
+    "type": "year_rollover_candidate",
+    "field": "year",
+    "current": 2025,
+    "candidate": 2027,
+    "source": "official_rollover_detector",
+    "source_url": "https://ubicomp.org/",
+    "confidence": 0.3,
+    "checked_at": "2026-12-09T03:47:45Z",
+    "created_at": "2026-12-09T03:47:45Z"
   }
 ]
