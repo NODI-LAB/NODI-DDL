@@ -1,15 +1,15 @@
 # NODIDDL Sync Report
 
-- Generated at: 2026-12-14T07:57:10Z
+- Generated at: 2026-12-15T13:59:20Z
 - Conferences: 134
 - Deadlines: 134
 - TBD paper deadlines: 7
-- Pending updates: 53
+- Pending updates: 54
 - mlciv matched updates: 15
 - ccfddl matched updates: 0
 - Official crawl reports: 134
-- Rollover candidates: 50
+- Rollover candidates: 51
 
 ## Pending Update Types
 
-- year_rollover_candidate: 53
+- year_rollover_candidate: 54
