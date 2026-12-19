@@ -571,8 +571,7 @@
   {
     "slug": "ecir",
     "url": "https://www.ecir.org/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "sigspatial",
