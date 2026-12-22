@@ -606,7 +606,8 @@
   {
     "slug": "cav",
     "url": "https://i-cav.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "lics",
