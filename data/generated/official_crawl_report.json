@@ -357,8 +357,7 @@
   {
     "slug": "icaps",
     "url": "https://www.icaps-conference.org/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "pldi",
