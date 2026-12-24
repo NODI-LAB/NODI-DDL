@@ -37,7 +37,7 @@
     },
     "location": "Kyoto, Japan",
     "source_url": "https://2027.aclweb.org/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.88,
     "internal_status": "agent_checked",
@@ -82,7 +82,7 @@
     },
     "location": "Kyoto, Japan",
     "source_url": "https://2027.ijcai.org/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.88,
     "internal_status": "agent_checked",
@@ -127,7 +127,7 @@
     },
     "location": "San Jose, California, USA",
     "source_url": "https://sigir2027.org/en-AU/pages/attending/key-dates",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.88,
     "internal_status": "agent_checked",
@@ -172,7 +172,7 @@
     },
     "location": "Rio de Janeiro, Brazil",
     "source_url": "https://icml.cc/Conferences/2027/CallForPapers",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.88,
     "internal_status": "agent_checked",
@@ -210,16 +210,16 @@
       "mandatory": null
     },
     "paper_deadline": {
-      "datetime": "2027-01-24T23:59:59+00:00",
-      "display": "2027-01-24 23:59:59 GMT",
+      "datetime": "2027-01-28T22:00:00+00:00",
+      "display": "2027-01-28 22:00:00 GMT",
       "timezone": "GMT",
       "mandatory": null
     },
     "location": "Anaheim, CA, USA",
     "source_url": "https://s2027.siggraph.org/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
-    "confidence": 0.68,
+    "confidence": 0.88,
     "internal_status": "agent_checked",
     "notes": "ccfddl: SIGGRAPH 2026 已截止；当前未见 2027 记录。",
     "website_source": "nodi"
@@ -243,9 +243,9 @@
     "enabled": true,
     "year": 2027,
     "conference_date": {
-      "start": "2027-07-01",
-      "end": "2027-07-31",
-      "display": "July 2027"
+      "start": "2027-08-16",
+      "end": "2027-08-20",
+      "display": "August 16-20, 2027"
     },
     "abstract_deadline": {
       "datetime": null,
@@ -254,16 +254,16 @@
       "mandatory": null
     },
     "paper_deadline": {
-      "datetime": "2027-02-25T23:59:59-12:00",
-      "display": "2027-02-25 23:59:59 AoE",
+      "datetime": "2027-02-26T23:59:59-12:00",
+      "display": "2027-02-26 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
-    "location": "TBA",
+    "location": "Toronto, Canada",
     "source_url": "https://www.auai.org/uai2027/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
-    "confidence": 0.68,
+    "confidence": 0.88,
     "internal_status": "agent_checked",
     "notes": "ccfddl: UAI 2026 已截止；当前未见 2027 记录。",
     "website_source": "nodi"
@@ -306,7 +306,7 @@
     },
     "location": "Florence, Italy",
     "source_url": "https://2027.ieee-iros.org/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.88,
     "internal_status": "agent_checked",
@@ -332,9 +332,9 @@
     "enabled": true,
     "year": 2027,
     "conference_date": {
-      "start": "2027-10-02",
-      "end": "2027-10-08",
-      "display": "October 2027"
+      "start": "2027-10-03",
+      "end": "2027-10-07",
+      "display": "October 3-7, 2027"
     },
     "abstract_deadline": {
       "datetime": "2025-03-04T09:59:59+00:00",
@@ -343,18 +343,63 @@
       "mandatory": null
     },
     "paper_deadline": {
-      "datetime": "2027-03-07T23:59:59-12:00",
-      "display": "2027-03-07 23:59:59 AoE",
+      "datetime": "2027-03-11T23:59:59-12:00",
+      "display": "2027-03-11 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
     "location": "Hong Kong",
-    "source_url": "https://iccv.thecvf.com/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "source_url": "https://iccv.thecvf.com/Conferences/2027/Dates",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
-    "confidence": 0.68,
+    "confidence": 0.88,
     "internal_status": "agent_checked",
     "notes": "ccfddl: ICCV 为奇数年主会；未见 2027 记录，最新收录为 2025，已截止。",
+    "website_source": "nodi"
+  },
+  {
+    "slug": "emnlp",
+    "name": "EMNLP",
+    "website": "https://www.aclweb.org/portal/emnlp",
+    "category": "人工智能 / 机器学习 / NLP / CV / Robotics",
+    "direction": "Natural Language Processing",
+    "ccf": "B",
+    "nodi_score": 8.9,
+    "accepted_topics": [
+      "NLP",
+      "大语言模型",
+      "文本生成",
+      "信息抽取",
+      "机器翻译",
+      "语言理解"
+    ],
+    "note": "NLP 强会，主会 Long Paper 认可度高。",
+    "enabled": true,
+    "year": 2027,
+    "conference_date": {
+      "start": "2027-11-02",
+      "end": "2027-11-07",
+      "display": "November 2-7, 2027"
+    },
+    "abstract_deadline": {
+      "datetime": null,
+      "display": "—",
+      "timezone": null,
+      "mandatory": null
+    },
+    "paper_deadline": {
+      "datetime": "2027-04-05T23:59:59-12:00",
+      "display": "2027-04-05 23:59:59 AoE",
+      "timezone": "AoE",
+      "mandatory": null
+    },
+    "location": "Riviera Maya, Mexico",
+    "source_url": "https://2027.emnlp.org/",
+    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_updated_at": "2026-06-26T15:40:41Z",
+    "confidence": 0.88,
+    "internal_status": "agent_checked",
+    "notes": "ccfddl: EMNLP 2026 已截止；当前未见 2027 记录。",
     "website_source": "nodi"
   },
   {
@@ -395,7 +440,7 @@
     },
     "location": "Hong Kong SAR, China",
     "source_url": "https://2027.acmmm.org/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.68,
     "internal_status": "agent_checked",
@@ -433,16 +478,16 @@
       "mandatory": null
     },
     "paper_deadline": {
-      "datetime": "2027-04-21T23:59:59-12:00",
-      "display": "2027-04-21 23:59:59 AoE",
+      "datetime": "2027-04-08T23:59:59-12:00",
+      "display": "2027-04-08 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
     "location": "Honolulu, Hawaii, USA",
     "source_url": "https://recsys.acm.org/recsys27/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
-    "confidence": 0.68,
+    "confidence": 0.88,
     "internal_status": "agent_checked",
     "notes": "ccfddl: RecSys 2026 已截止；当前未见 2027 记录。",
     "website_source": "nodi"
@@ -486,7 +531,7 @@
     },
     "location": "Europe",
     "source_url": "https://neurips.cc/Conferences/FutureMeetings",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.68,
     "internal_status": "agent_checked",
@@ -530,56 +575,11 @@
     },
     "location": "Sydney, Australia",
     "source_url": "http://www.cikmconference.org/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.68,
     "internal_status": "agent_checked",
     "notes": "ccfddl: CIKM 2026 已截止；当前未见 2027 记录。",
-    "website_source": "nodi"
-  },
-  {
-    "slug": "emnlp",
-    "name": "EMNLP",
-    "website": "https://www.aclweb.org/portal/emnlp",
-    "category": "人工智能 / 机器学习 / NLP / CV / Robotics",
-    "direction": "Natural Language Processing",
-    "ccf": "B",
-    "nodi_score": 8.9,
-    "accepted_topics": [
-      "NLP",
-      "大语言模型",
-      "文本生成",
-      "信息抽取",
-      "机器翻译",
-      "语言理解"
-    ],
-    "note": "NLP 强会，主会 Long Paper 认可度高。",
-    "enabled": true,
-    "year": 2027,
-    "conference_date": {
-      "start": "2027-10-24",
-      "end": "2027-10-29",
-      "display": "October 24-29, 2027"
-    },
-    "abstract_deadline": {
-      "datetime": null,
-      "display": "—",
-      "timezone": null,
-      "mandatory": null
-    },
-    "paper_deadline": {
-      "datetime": "2027-05-25T23:59:59-12:00",
-      "display": "2027-05-25 23:59:59 AoE",
-      "timezone": "AoE",
-      "mandatory": null
-    },
-    "location": "TBA",
-    "source_url": "https://2027.emnlp.org/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
-    "last_updated_at": "2026-06-26T15:40:41Z",
-    "confidence": 0.68,
-    "internal_status": "agent_checked",
-    "notes": "ccfddl: EMNLP 2026 已截止；当前未见 2027 记录。",
     "website_source": "nodi"
   },
   {
@@ -601,9 +601,9 @@
     "enabled": true,
     "year": 2027,
     "conference_date": {
-      "start": "2027-11-12",
-      "end": "2027-11-15",
-      "display": "November 12-15, 2027"
+      "start": "2027-11-15",
+      "end": "2027-11-18",
+      "display": "November 15-18, 2027"
     },
     "abstract_deadline": {
       "datetime": "2026-05-30T23:59:59-12:00",
@@ -617,9 +617,9 @@
       "timezone": "AoE",
       "mandatory": null
     },
-    "location": "TBA",
-    "source_url": "http://icdm2027.neu.edu.cn/",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "location": "Brisbane, Australia",
+    "source_url": "https://icdm2027-website.onrender.com/",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "last_updated_at": "2026-06-26T15:40:41Z",
     "confidence": 0.68,
     "internal_status": "agent_checked",

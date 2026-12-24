@@ -20,7 +20,7 @@
     "source": "mlciv",
     "source_url": "https://2027.aclweb.org/",
     "source_record_id": "acl27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.88,
     "notes": "All submissions via ACL Rolling Review — ARR submission deadline January 4, 2027 (AoE). More info here."
   },
@@ -45,7 +45,7 @@
     "source": "mlciv",
     "source_url": "https://2027.acmmm.org/",
     "source_record_id": "mm27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.68,
     "notes": "Predicted deadline based on historical MM pattern (past deadlines — 2025 Apr 8, 2024 Apr 8, 2023 Apr 30). Venue and dates confirmed (Hong Kong, Nov 8-12), paper deadline not yet announced. Please verify on the official conference website. More info here."
   },
@@ -70,7 +70,7 @@
     "source": "mlciv",
     "source_url": "http://www.cikmconference.org/",
     "source_record_id": "CIKM27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.68,
     "notes": "Predicted deadline based on historical CIKM pattern (past deadlines — 2026 May 23, 2025 May 23, 2024 May 20). Host Sydney, Australia and dates Oct 25-29, 2027 announced (tentative); submission deadline not yet announced. Please verify on the official conference website. More info here."
   },
@@ -80,59 +80,59 @@
     "year": 2027,
     "website": "https://2027.emnlp.org/",
     "conference_date": {
-      "start": "2027-10-24",
-      "end": "2027-10-29",
-      "display": "October 24-29, 2027"
+      "start": "2027-11-02",
+      "end": "2027-11-07",
+      "display": "November 2-7, 2027"
     },
     "paper_deadline": {
-      "datetime": "2027-05-25T23:59:59-12:00",
-      "display": "2027-05-25 23:59:59 AoE",
+      "datetime": "2027-04-05T23:59:59-12:00",
+      "display": "2027-04-05 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
-    "location": "TBA",
+    "location": "Riviera Maya, Mexico",
     "timezone": "AoE",
     "source": "mlciv",
     "source_url": "https://2027.emnlp.org/",
     "source_record_id": "emnlp27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
-    "confidence": 0.68,
-    "notes": "Predicted deadline based on historical EMNLP pattern (past deadlines — 2026 May 25, 2025 May 19, 2024 Jun 15). Please verify on the official conference website. More info here."
+    "last_checked_at": "2026-12-24T22:54:59Z",
+    "confidence": 0.88,
+    "notes": "Official ARR submission deadline April 5, 2027 (site gives no time zone, AoE assumed per ARR practice). Full call for papers and commitment date not yet announced. More info here."
   },
   {
     "slug": "iccv",
     "title": "ICCV",
     "year": 2027,
-    "website": "https://iccv.thecvf.com/",
+    "website": "https://iccv.thecvf.com/Conferences/2027/Dates",
     "conference_date": {
-      "start": "2027-10-02",
-      "end": "2027-10-08",
-      "display": "October 2027"
+      "start": "2027-10-03",
+      "end": "2027-10-07",
+      "display": "October 3-7, 2027"
     },
     "paper_deadline": {
-      "datetime": "2027-03-07T23:59:59-12:00",
-      "display": "2027-03-07 23:59:59 AoE",
+      "datetime": "2027-03-11T23:59:59-12:00",
+      "display": "2027-03-11 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
     "location": "Hong Kong",
     "timezone": "AoE",
     "source": "mlciv",
-    "source_url": "https://iccv.thecvf.com/",
+    "source_url": "https://iccv.thecvf.com/Conferences/2027/Dates",
     "source_record_id": "iccv27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
-    "confidence": 0.68,
-    "notes": "Predicted deadline based on historical ICCV biennial pattern (past deadlines — 2025 Mar 7, 2023 Mar 8). Host city Hong Kong confirmed by CVF; dates and deadline not yet announced. Please verify on the official conference website. More info here."
+    "last_checked_at": "2026-12-24T22:54:59Z",
+    "confidence": 0.88,
+    "notes": "Official dates — paper enrollment March 4, submission March 11, 2027 (AoE). Workshops Oct 3-4, main conference Oct 5-7. More info here."
   },
   {
     "slug": "icdm",
     "title": "ICDM",
     "year": 2027,
-    "website": "http://icdm2027.neu.edu.cn/",
+    "website": "https://icdm2027-website.onrender.com/",
     "conference_date": {
-      "start": "2027-11-12",
-      "end": "2027-11-15",
-      "display": "November 12-15, 2027"
+      "start": "2027-11-15",
+      "end": "2027-11-18",
+      "display": "November 15-18, 2027"
     },
     "paper_deadline": {
       "datetime": "2027-06-06T23:59:59-12:00",
@@ -140,14 +140,14 @@
       "timezone": "AoE",
       "mandatory": null
     },
-    "location": "TBA",
+    "location": "Brisbane, Australia",
     "timezone": "AoE",
     "source": "mlciv",
-    "source_url": "http://icdm2027.neu.edu.cn/",
+    "source_url": "https://icdm2027-website.onrender.com/",
     "source_record_id": "icdm27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.68,
-    "notes": "Predicted deadline based on historical ICDM pattern (past deadlines — 2026 Jun 6, 2025 Jun 6, 2024 Jun 14). Please verify on the official conference website. More info here."
+    "notes": "Predicted deadline based on historical ICDM pattern (past deadlines — 2026 Jun 6, 2025 Jun 6, 2024 Jun 14). A preliminary ICDM 2027 site lists Brisbane, Nov 15-18 and a June 6 paper deadline, but the full call for papers is not yet out. More info here."
   },
   {
     "slug": "icml",
@@ -170,7 +170,7 @@
     "source": "mlciv",
     "source_url": "https://icml.cc/Conferences/2027/CallForPapers",
     "source_record_id": "icml27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.88,
     "notes": "Abstract deadline January 14, 2027 (AoE); paper submission deadline January 22, 2027 (AoE); strict, no extensions. More info here."
   },
@@ -195,7 +195,7 @@
     "source": "mlciv",
     "source_url": "https://2027.ijcai.org/",
     "source_record_id": "ijcai27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.88,
     "notes": "Abstract deadline January 4, 2027 (AoE); paper submission deadline January 11, 2027 (AoE). More info here."
   },
@@ -220,7 +220,7 @@
     "source": "mlciv",
     "source_url": "https://2027.ieee-iros.org/",
     "source_record_id": "iros27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.88,
     "notes": "Paper submission deadline March 1, 2027. More info here."
   },
@@ -228,26 +228,26 @@
     "slug": "kdd",
     "title": "KDD-2",
     "year": 2027,
-    "website": "https://kdd2027.kdd.org/",
+    "website": "https://kdd2027.kdd.org/research-track-call-for-papers/",
     "conference_date": {
       "start": "2027-08-01",
       "end": "2027-08-05",
       "display": "August 1-5, 2027"
     },
     "paper_deadline": {
-      "datetime": "2027-02-10T23:59:59-12:00",
-      "display": "2027-02-10 23:59:59 AoE",
+      "datetime": "2027-01-25T23:59:59-12:00",
+      "display": "2027-01-25 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
     "location": "San Jose, California, USA",
     "timezone": "AoE",
     "source": "mlciv",
-    "source_url": "https://kdd2027.kdd.org/",
+    "source_url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
     "source_record_id": "kdd26-227",
-    "last_checked_at": "2026-12-23T22:56:11Z",
-    "confidence": 0.68,
-    "notes": "Predicted deadline based on historical KDD-2 pattern (past deadlines — 2026 Feb 10, 2025 Feb 10). Please verify on the official conference website. More info here."
+    "last_checked_at": "2026-12-24T22:54:59Z",
+    "confidence": 0.88,
+    "notes": "Official Research Track second cycle — abstract Jan 18, paper Jan 25, 2027 (AoE). Notification May 3, 2027. More info here."
   },
   {
     "slug": "neurips",
@@ -270,7 +270,7 @@
     "source": "mlciv",
     "source_url": "https://neurips.cc/Conferences/FutureMeetings",
     "source_record_id": "neurips27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.68,
     "notes": "Predicted deadline based on historical NeurIPS pattern (past deadlines — 2026 May 6, 2025 May 16, 2024 May 22). Please verify on the official conference website. More info here."
   },
@@ -285,8 +285,8 @@
       "display": "August 23-27, 2027"
     },
     "paper_deadline": {
-      "datetime": "2027-04-21T23:59:59-12:00",
-      "display": "2027-04-21 23:59:59 AoE",
+      "datetime": "2027-04-08T23:59:59-12:00",
+      "display": "2027-04-08 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
@@ -295,9 +295,9 @@
     "source": "mlciv",
     "source_url": "https://recsys.acm.org/recsys27/",
     "source_record_id": "recsys27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
-    "confidence": 0.68,
-    "notes": "Predicted deadline based on historical RecSys pattern (past deadlines — 2026 Apr 21, 2023 Apr 21, 2022 May 3); host Honolulu, Hawaii and dates Aug 23-27, 2027 confirmed, paper deadline not yet announced. More info here."
+    "last_checked_at": "2026-12-24T22:54:59Z",
+    "confidence": 0.88,
+    "notes": "Official dates — abstracts April 1, papers April 8, 2027 (AoE). More info here."
   },
   {
     "slug": "siggraph",
@@ -310,8 +310,8 @@
       "display": "August 8-12, 2027"
     },
     "paper_deadline": {
-      "datetime": "2027-01-24T23:59:59+00:00",
-      "display": "2027-01-24 23:59:59 GMT",
+      "datetime": "2027-01-28T22:00:00+00:00",
+      "display": "2027-01-28 22:00:00 GMT",
       "timezone": "GMT",
       "mandatory": null
     },
@@ -320,9 +320,9 @@
     "source": "mlciv",
     "source_url": "https://s2027.siggraph.org/",
     "source_record_id": "siggraph27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
-    "confidence": 0.68,
-    "notes": "Predicted deadline based on historical SIGGRAPH pattern (past deadlines — 2025 Jan 24, 2024 Jan 24, 2023 Jan 24). Venue and dates confirmed (Anaheim, Aug 8-12), paper deadline not yet announced. Please verify on the official conference website. More info here."
+    "last_checked_at": "2026-12-24T22:54:59Z",
+    "confidence": 0.88,
+    "notes": "Official Technical Papers dates — submission form Jan 21, paper Jan 28, upload Jan 29, 2027 (all 22:00 UTC). More info here."
   },
   {
     "slug": "sigir",
@@ -345,7 +345,7 @@
     "source": "mlciv",
     "source_url": "https://sigir2027.org/en-AU/pages/attending/key-dates",
     "source_record_id": "sigir27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
+    "last_checked_at": "2026-12-24T22:54:59Z",
     "confidence": 0.88,
     "notes": "Abstract deadline January 14, 2027; paper submission deadline January 21, 2027 (per official key dates). More info here."
   },
@@ -355,23 +355,23 @@
     "year": 2027,
     "website": "https://www.auai.org/uai2027/",
     "conference_date": {
-      "start": "2027-07-01",
-      "end": "2027-07-31",
-      "display": "July 2027"
+      "start": "2027-08-16",
+      "end": "2027-08-20",
+      "display": "August 16-20, 2027"
     },
     "paper_deadline": {
-      "datetime": "2027-02-25T23:59:59-12:00",
-      "display": "2027-02-25 23:59:59 AoE",
+      "datetime": "2027-02-26T23:59:59-12:00",
+      "display": "2027-02-26 23:59:59 AoE",
       "timezone": "AoE",
       "mandatory": null
     },
-    "location": "TBA",
+    "location": "Toronto, Canada",
     "timezone": "AoE",
     "source": "mlciv",
     "source_url": "https://www.auai.org/uai2027/",
     "source_record_id": "uai27",
-    "last_checked_at": "2026-12-23T22:56:11Z",
-    "confidence": 0.68,
-    "notes": "Predicted deadline based on historical UAI pattern (past deadlines — 2026 Feb 25, 2025 Jan 5, 2024 Feb 9). Please verify on the official conference website. More info here."
+    "last_checked_at": "2026-12-24T22:54:59Z",
+    "confidence": 0.88,
+    "notes": "Official dates — paper submission Feb 26, 2027 (AoE), author notification June 1. More info here."
   }
 ]
