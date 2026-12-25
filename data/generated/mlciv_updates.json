@@ -20,7 +20,7 @@
     "source": "mlciv",
     "source_url": "https://2027.aclweb.org/",
     "source_record_id": "acl27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "All submissions via ACL Rolling Review — ARR submission deadline January 4, 2027 (AoE). More info here."
   },
@@ -45,7 +45,7 @@
     "source": "mlciv",
     "source_url": "https://2027.acmmm.org/",
     "source_record_id": "mm27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.68,
     "notes": "Predicted deadline based on historical MM pattern (past deadlines — 2025 Apr 8, 2024 Apr 8, 2023 Apr 30). Venue and dates confirmed (Hong Kong, Nov 8-12), paper deadline not yet announced. Please verify on the official conference website. More info here."
   },
@@ -70,7 +70,7 @@
     "source": "mlciv",
     "source_url": "http://www.cikmconference.org/",
     "source_record_id": "CIKM27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.68,
     "notes": "Predicted deadline based on historical CIKM pattern (past deadlines — 2026 May 23, 2025 May 23, 2024 May 20). Host Sydney, Australia and dates Oct 25-29, 2027 announced (tentative); submission deadline not yet announced. Please verify on the official conference website. More info here."
   },
@@ -95,7 +95,7 @@
     "source": "mlciv",
     "source_url": "https://2027.emnlp.org/",
     "source_record_id": "emnlp27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Official ARR submission deadline April 5, 2027 (site gives no time zone, AoE assumed per ARR practice). Full call for papers and commitment date not yet announced. More info here."
   },
@@ -120,7 +120,7 @@
     "source": "mlciv",
     "source_url": "https://iccv.thecvf.com/Conferences/2027/Dates",
     "source_record_id": "iccv27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Official dates — paper enrollment March 4, submission March 11, 2027 (AoE). Workshops Oct 3-4, main conference Oct 5-7. More info here."
   },
@@ -145,7 +145,7 @@
     "source": "mlciv",
     "source_url": "https://icdm2027-website.onrender.com/",
     "source_record_id": "icdm27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.68,
     "notes": "Predicted deadline based on historical ICDM pattern (past deadlines — 2026 Jun 6, 2025 Jun 6, 2024 Jun 14). A preliminary ICDM 2027 site lists Brisbane, Nov 15-18 and a June 6 paper deadline, but the full call for papers is not yet out. More info here."
   },
@@ -170,7 +170,7 @@
     "source": "mlciv",
     "source_url": "https://icml.cc/Conferences/2027/CallForPapers",
     "source_record_id": "icml27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Abstract deadline January 14, 2027 (AoE); paper submission deadline January 22, 2027 (AoE); strict, no extensions. More info here."
   },
@@ -195,7 +195,7 @@
     "source": "mlciv",
     "source_url": "https://2027.ijcai.org/",
     "source_record_id": "ijcai27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Abstract deadline January 4, 2027 (AoE); paper submission deadline January 11, 2027 (AoE). More info here."
   },
@@ -220,7 +220,7 @@
     "source": "mlciv",
     "source_url": "https://2027.ieee-iros.org/",
     "source_record_id": "iros27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Paper submission deadline March 1, 2027. More info here."
   },
@@ -245,7 +245,7 @@
     "source": "mlciv",
     "source_url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
     "source_record_id": "kdd26-227",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Official Research Track second cycle — abstract Jan 18, paper Jan 25, 2027 (AoE). Notification May 3, 2027. More info here."
   },
@@ -270,7 +270,7 @@
     "source": "mlciv",
     "source_url": "https://neurips.cc/Conferences/FutureMeetings",
     "source_record_id": "neurips27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.68,
     "notes": "Predicted deadline based on historical NeurIPS pattern (past deadlines — 2026 May 6, 2025 May 16, 2024 May 22). Please verify on the official conference website. More info here."
   },
@@ -295,7 +295,7 @@
     "source": "mlciv",
     "source_url": "https://recsys.acm.org/recsys27/",
     "source_record_id": "recsys27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Official dates — abstracts April 1, papers April 8, 2027 (AoE). More info here."
   },
@@ -320,7 +320,7 @@
     "source": "mlciv",
     "source_url": "https://s2027.siggraph.org/",
     "source_record_id": "siggraph27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Official Technical Papers dates — submission form Jan 21, paper Jan 28, upload Jan 29, 2027 (all 22:00 UTC). More info here."
   },
@@ -345,7 +345,7 @@
     "source": "mlciv",
     "source_url": "https://sigir2027.org/en-AU/pages/attending/key-dates",
     "source_record_id": "sigir27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Abstract deadline January 14, 2027; paper submission deadline January 21, 2027 (per official key dates). More info here."
   },
@@ -370,7 +370,7 @@
     "source": "mlciv",
     "source_url": "https://www.auai.org/uai2027/",
     "source_record_id": "uai27",
-    "last_checked_at": "2026-12-24T22:54:59Z",
+    "last_checked_at": "2026-12-25T22:55:33Z",
     "confidence": 0.88,
     "notes": "Official dates — paper submission Feb 26, 2027 (AoE), author notification June 1. More info here."
   }
