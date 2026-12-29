@@ -146,8 +146,7 @@
   {
     "slug": "micro",
     "url": "https://microarch.org/micro/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "asplos",
@@ -223,8 +222,7 @@
   {
     "slug": "sigmetrics",
     "url": "https://www.sigmetrics.org/sigmetrics/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "rtss",
@@ -535,8 +533,7 @@
   {
     "slug": "cikm",
     "url": "https://cikm.org/",
-    "status": "ok",
-    "candidate_count": 0
+    "status": "fetch_failed"
   },
   {
     "slug": "icdm",
@@ -632,7 +629,8 @@
   {
     "slug": "esa",
     "url": "https://algo-conference.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "icalp",
