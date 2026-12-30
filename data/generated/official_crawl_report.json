@@ -26,32 +26,38 @@
   {
     "slug": "crypto",
     "url": "https://crypto.iacr.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "eurocrypt",
     "url": "https://eurocrypt.iacr.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "asiacrypt",
     "url": "https://asiacrypt.iacr.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "ches",
     "url": "https://ches.iacr.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "tcc",
     "url": "https://tcc.iacr.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "pkc",
     "url": "https://pkc.iacr.org/",
-    "status": "fetch_failed"
+    "status": "ok",
+    "candidate_count": 0
   },
   {
     "slug": "csf",
