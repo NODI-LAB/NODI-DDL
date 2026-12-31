@@ -1,6 +1,6 @@
 # NODIDDL Sync Report
 
-- Generated at: 2026-12-30T23:41:21Z
+- Generated at: 2026-12-31T23:40:19Z
 - Conferences: 134
 - Deadlines: 134
 - TBD paper deadlines: 7
